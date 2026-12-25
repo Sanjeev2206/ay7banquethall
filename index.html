@@ -51,8 +51,8 @@
    card.style.transform='translate(-50%,-50%) translateX('+x+'px) scale('+scale+') rotateY('+(-direction*8*Math.min(distance,1))+'deg)';
    card.style.opacity=distance<2.8?String(Math.max(0,1-distance*.22)):'0';
    card.style.zIndex=String(10-Math.round(distance*2));
-   card.style.pointerEvents=distance<.52?'auto':'none';
-   card.setAttribute('aria-hidden',distance<.52?'false':'true');
+   card.style.pointerEvents=distance<2.8?'auto':'none';
+   card.setAttribute('aria-hidden',distance<2.8?'false':'true');
   });
  }
  function move(step){progress=(progress+step+count)%count;render();}
